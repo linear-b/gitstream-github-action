@@ -39,7 +39,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@actions/core": "^2.0.3",
-    "@linearb/gitstream-core": "2.1.320"
+    "@linearb/gitstream-core": "2.1.321"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
