@@ -2,8 +2,8 @@ exports.id = 880;
 exports.ids = [880];
 exports.modules = {
 
-/***/ 13880:
-/***/ ((module) => {
+/***/ 13880
+(module) {
 
 const LIMITER_TYPES = {
   MEMORY: 'memory',
@@ -28,7 +28,7 @@ module.exports = {
 };
 
 
-/***/ })
+/***/ }
 
 };
 ;
